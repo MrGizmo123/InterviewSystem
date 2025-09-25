@@ -1,0 +1,207 @@
+/* Same base styles as before */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fafafa;
+  margin: 0;
+  padding: 0;
+}
+
+.admin-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.admin-header {
+  display: flex;
+  align-items: center;
+  padding: 0.8rem 1.5rem;
+  background: #fce4ec;
+  color: #333;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  background-color: #ce93d8;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-right: 0.8rem;
+}
+
+.title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #6b21a8;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.admin-content {
+  flex: 1;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.search-bar {
+  margin-bottom: 1rem;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 0.7rem;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  background: #fff;
+  transition: border-color 0.3s ease;
+}
+
+.search-bar input:focus {
+  outline: none;
+  border-color: #ba68c8;
+  box-shadow: 0 0 5px rgba(186,104,200,0.4);
+}
+
+.candidate-list table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.candidate-list th,
+.candidate-list td {
+  padding: 0.8rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.candidate-list th {
+  background-color: #ede7f6;
+  color: #4a148c;
+}
+
+.candidate-list tr:hover {
+  background-color: #f9f3fc;
+}
+
+.no-results {
+  text-align: center;
+  color: #777;
+  padding: 1rem;
+}
+
+/* Status labels */
+.status.present {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.status.absent {
+  color: #c62828;
+  font-weight: bold;
+}
+
+/* Action buttons */
+.mark-btn, .unmark-btn {
+  padding: 0.4rem 0.9rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background-color 0.3s ease;
+}
+
+.mark-btn {
+  background-color: #81c784;
+  color: #fff;
+}
+
+.mark-btn:hover {
+  background-color: #66bb6a;
+}
+
+.unmark-btn {
+  background-color: #e57373;
+  color: #fff;
+}
+
+.unmark-btn:hover {
+  background-color: #ef5350;
+}
+
+.admin-main {
+  display: flex;
+  height: 100%;
+}
+
+/* Sidebar */
+.candidate-sidebar {
+  width: 30%;
+  background: #fce4ec;
+  border-left: 2px solid #e1bee7;
+  padding: 1rem;
+  border-radius: 0 12px 12px 0;
+  box-shadow: -2px 0 6px rgba(0,0,0,0.1);
+}
+
+.candidate-sidebar h3 {
+  margin-top: 0;
+  color: #6a1b9a;
+}
+
+.candidate-sidebar p {
+  margin: 0.4rem 0;
+  color: #444;
+}
+
+.info-box {
+  margin-top: 1rem;
+  padding: 0.8rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.info-box h4 {
+  margin: 0 0 0.5rem 0;
+  color: #6a1b9a;
+}
+
+.status.present {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.status.absent {
+  color: #c62828;
+  font-weight: bold;
+}
+
+.accept-btn {
+  margin-top: 0.8rem;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 12px;
+  background-color: #81c784;
+  color: #fff;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.accept-btn:hover {
+  background-color: #66bb6a;
+}

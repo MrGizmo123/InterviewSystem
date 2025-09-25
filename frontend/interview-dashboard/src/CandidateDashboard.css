@@ -1,0 +1,351 @@
+/* CandidateInterviewDashboard.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    margin: 0;
+    padding: 0;
+}
+
+.dashboard {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* ---------------- LOGIN FORM ---------------- */
+.login-form {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 2rem;
+    background: #fce4ec;
+    border-radius: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.login-form h2 {
+    margin-bottom: 1.5rem;
+    color: #6b21a8;
+}
+
+.login-form .form-group {
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+.login-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: #444;
+}
+
+.login-form input,
+.login-form select {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 1rem;
+    background-color: #fff;
+}
+
+.login-form button {
+    margin-top: 1rem;
+    padding: 0.7rem 1.5rem;
+    border: none;
+    border-radius: 12px;
+    background-color: #ba68c8;
+    color: #fff;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.login-form button:hover {
+    background-color: #9c27b0;
+}
+
+/* ---------------- TOPBAR ---------------- */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1.5rem;
+    color: #333;
+    transition: background 0.3s ease;
+}
+
+
+.title-section {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+    background-color: #ce93d8;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 0.8rem;
+}
+
+.title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #6b21a8;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.timer-section {
+    text-align: right;
+}
+
+.timer-label {
+    font-size: 0.85rem;
+    color: #444;
+}
+
+.timer-display {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 0.3rem 0;
+}
+
+.timer-controls button {
+    margin-left: 0.5rem;
+    padding: 0.4rem 0.8rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #f48fb1;
+    color: #fff;
+    transition: background-color 0.3s ease;
+}
+
+.timer-controls button:hover {
+    background-color: #ec407a;
+}
+
+/* ---------------- CONTENT ---------------- */
+.content {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+.sidebar.wider {
+    width: 30%;
+    background-color: #ede7f6;
+    padding: 1rem;
+    border-right: 2px solid #ddd;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    margin-right: 1rem;
+}
+
+.candidate-name {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #4a148c;
+}
+
+.candidate-role {
+    font-size: 0.95rem;
+    color: #666;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.4rem;
+}
+
+.skill-tag {
+    background: #d1c4e9;
+    padding: 0.3rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    color: #311b92;
+}
+
+.info-box {
+    background: #fff;
+    border-radius: 12px;
+    padding: 0.8rem;
+    margin-top: 1rem;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.info-title {
+    font-weight: bold;
+    margin-bottom: 0.4rem;
+    color: #6b21a8;
+}
+
+.info-content {
+    font-size: 0.9rem;
+    color: #444;
+    line-height: 1.4;
+}
+
+/* ---------------- MAIN CONTENT ---------------- */
+.main-content {
+    flex: 1;
+    padding: 1.5rem;
+    overflow-y: auto;
+}
+
+.evaluation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.avg-score {
+    background: #f3e5f5;
+    padding: 0.4rem 0.8rem;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    color: #6a1b9a;
+}
+
+.evaluation-section {
+    margin-top: 1rem;
+}
+
+.attribute {
+    margin-bottom: 1rem;
+}
+
+.attribute label {
+    font-weight: bold;
+    color: #333;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background: #f3f3f3;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 0.5rem 0;
+}
+
+.fill {
+    height: 100%;
+    border-radius: 8px;
+}
+
+.fill.technical {
+    background-color: #81d4fa;
+}
+
+.fill.communication {
+    background-color: #aed581;
+}
+
+.fill.culture {
+    background-color: #ffb74d;
+}
+
+.fill.problem {
+    background-color: #e57373;
+}
+
+.score-input {
+    width: 70px;
+    padding: 0.3rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 0.9rem;
+    -moz-appearance: textfield;
+}
+
+.score-input::-webkit-inner-spin-button,
+.score-input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.comments textarea {
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    padding: 0.6rem;
+    resize: none;
+    margin-top: 0.5rem;
+}
+
+.actions {
+    margin-top: 1rem;
+}
+
+.actions button {
+    padding: 0.5rem 1.2rem;
+    border: none;
+    border-radius: 12px;
+    margin-right: 0.6rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.actions .submit {
+    background-color: #81c784;
+    color: white;
+}
+
+.actions .submit:hover {
+    background-color: #66bb6a;
+}
+
+.actions .clear {
+    background-color: #b0bec5;
+    color: white;
+}
+
+.actions .clear:hover {
+    background-color: #90a4ae;
+}
+
+.status {
+    margin-top: 0.8rem;
+    font-size: 0.9rem;
+    color: #444;
+}
+
+.login-radio-container label {
+    display: flex;
+    flex-direction: row;
+    gap: 0rem;
+    align-items: center;
+}
+
+.login-radio-container input {
+    margin: 0;
+}

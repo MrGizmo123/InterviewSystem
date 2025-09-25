@@ -1,0 +1,125 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    margin: 0;
+    padding: 0;
+}
+
+.form-page {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.form-header {
+    display: flex;
+    align-items: center;
+    padding: 0.8rem 1.5rem;
+    background: #fce4ec;
+    color: #333;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+    background-color: #ba68c8;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 0.8rem;
+}
+
+.title {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #6b21a8;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.form-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 2rem;
+}
+
+.candidate-form {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.candidate-form label {
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    color: #444;
+}
+
+.candidate-form input[type="text"] {
+    margin-top: 0.4rem;
+    padding: 0.6rem;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.candidate-form input[type="text"]:focus {
+    border-color: #ba68c8;
+    outline: none;
+    box-shadow: 0 0 5px rgba(186,104,200,0.4);
+}
+
+.submit-btn {
+    padding: 0.8rem;
+    border: none;
+    border-radius: 12px;
+    background-color: #81c784;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #66bb6a;
+}
+
+.radio-group, .checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-weight: bold;
+  color: #444;
+}
+
+.radio-group label,
+.checkbox-group label {
+    display: flex;
+    flex-direction: row;
+  align-items: center;   /* align checkbox/radio with text */
+  gap: 0.5rem;           /* space between input and text */
+  font-weight: normal;
+  color: #333;
+}
+
+.radio-group input,
+.checkbox-group input {
+  margin: 0;             /* remove default spacing */
+}
+
